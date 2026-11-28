@@ -43,6 +43,7 @@ public partial class ResourceNode : Area2D
 		_available = available;
 		Visible = available;
 		Monitoring = available;
-		SetDeferred(CollisionObject2D.PropertyName.Monitorable, available);
+		// Temporarily commented out
+		//SetDeferred(CollisionObject2D.PropertyName.Monitorable, available);
 	}
 }

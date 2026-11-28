@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://cqow47bch5ocs"]
 
+[ext_resource type="PackedScene" uid="uid://be8qbmt0fe144" path="res://Scenes/player.tscn" id="1_bo1nx"]
 [ext_resource type="Texture2D" uid="uid://dxr8tacw2jeep" path="res://Assets/Sprout Lands - Sprites - Basic pack/Tilesets/Grass.png" id="1_jjgbg"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bo1nx"]
@@ -80,6 +81,11 @@ texture = ExtResource("1_jjgbg")
 sources/0 = SubResource("TileSetAtlasSource_bo1nx")
 
 [node name="Main" type="Node2D" unique_id=517424836]
+
+[node name="Player" parent="." unique_id=1953148394 instance=ExtResource("1_bo1nx")]
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1677848635]
+zoom = Vector2(3, 3)
 
 [node name="TileMapLayers" type="Node" parent="." unique_id=368118934]
 
